@@ -42,7 +42,7 @@ Cross-validation and structured prediction aggregation are employed to improve g
 ### 4. Bias-Aware Evaluation
 Model performance is assessed by jointly considering logical accuracy and sensitivity to semantic content, supporting a balance between predictive performance and bias resistance.
 
-## 📊 Evaluation Metrics
+## 📈 Evaluation Metrics
 
 The system is evaluated using the official SemEval metrics:
 
